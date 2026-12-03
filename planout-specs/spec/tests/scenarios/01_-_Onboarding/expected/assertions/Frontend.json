@@ -7,6 +7,13 @@
     "rationale": "Swimlane \"Frontend\" emitted this pseudocode file."
   },
   {
+    "id": "frontend-01-onboarding-useusercontext-md-exists",
+    "category": "structural",
+    "target": "Frontend/01_-_Onboarding/useUserContext.md",
+    "check": "file_exists",
+    "rationale": "Swimlane \"Frontend\" emitted this pseudocode file."
+  },
+  {
     "id": "frontend-01-onboarding-dashboardnavigation-md-exists",
     "category": "structural",
     "target": "Frontend/01_-_Onboarding/DashboardNavigation.md",
