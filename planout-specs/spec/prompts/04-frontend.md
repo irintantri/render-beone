@@ -22,7 +22,7 @@ For every component and hook defined in the pseudocode:
 4. Call only the API endpoints defined in `spec/pseudocode/Logic/`. Read the API base URL from the source the **Frontend API base URL** section of `spec/tech-stack.md` specifies; the dev default MUST resolve to same-origin so requests are intercepted by the dev server's proxy. Never hardcode an absolute URL (`api.example.com`, production hosts, placeholders).
 5. Handle every response branch the pseudocode mentions (success, out-of-stock, error, etc.) and surface the user-facing copy exactly as spelled in `/spec/summary` (including localised strings).
 6. If the feature is localised, derive the locale from the source the pseudocode specifies (e.g. URL path segment) and switch all user-facing copy accordingly.
-7. Layout, spacing, colors, radii, and typography must visibly match the `.png` / `.structure.txt` for the feature. Use referenced `.svg` assets directly for artwork.
+7. Layout, spacing, colors, radii, and typography must visibly match the `.png` / `.structure.txt` for the feature. Use referenced `.svg` assets directly for artwork. SVGs listed in `spec/assets/PNG_SKIPPED.md` have no `.png`; use their `.structure.txt` and the `.svg` itself.
 
 Then write the page and app root:
 

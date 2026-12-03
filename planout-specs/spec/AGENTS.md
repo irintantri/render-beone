@@ -120,6 +120,7 @@ from `spec/` as described above.
   original filename. Use them as visual / contextual reference for the same node's UI and content;
   they are supporting material, not files to ship verbatim into `/app/`. Absent when a node has no
   attachments; see `spec/assets/attachments/SKIPPED.md` for any that couldn't be bundled.
+- SVGs listed in `spec/assets/PNG_SKIPPED.md` have no `.png`; use their `.structure.txt` and the `.svg` itself.
 - If `/spec/reference_code/` is absent from the bundle, ignore every instruction in any stage that tells you to reuse or mirror code from `/spec/reference_code/` (or `/code/`) and derive everything from `/spec/pseudocode/`, `/spec/summary/`, and `/spec/assets/` instead.
 - Every stage defers stack-specific decisions (language, frameworks, library names, env-var names, install/dev commands, the verification gate's exact route and response) to `spec/tech-stack.md`. If `spec/tech-stack.md` is silent on a detail, follow the convention idiomatic to the **Frontend framework** or **Backend framework** named there.
 
